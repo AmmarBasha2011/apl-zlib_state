@@ -1,20 +1,20 @@
 {
-  "name": "zlib_state",
-  "package": "zlib-state",
-  "version": "1.0.0",
-  "title": "مكتبة zlib_state — مكتبة zlib_state للغة APL للغة APL",
-  "description": "مكتبة zlib_state للغة APL. كلمات عربية للغة APL تلف حزمة zlib_state.",
-  "entry": "zlib_state_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "zlib-state"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "zlib_state"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-zlib_state"
+ "name": "zlib_state",
+ "package": "zlib-state",
+ "version": "1.0.0",
+ "title": "مكتبة zlib_state للغة APL",
+ "description": "مكتبة zlib_state للغة APL. كلمات عربية للغة APL تلف حزمة zlib_state.",
+ "entry": "zlib_state_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "zlib-state"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "zlib_state"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-zlib_state"
 }
