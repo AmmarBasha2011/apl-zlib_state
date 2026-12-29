@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة zlib_state للغة APL
 
 مكتبة zlib_state للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `zlib_state`.
